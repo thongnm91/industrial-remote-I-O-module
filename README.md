@@ -1,0 +1,49 @@
+# STM32 Nucleo-L152RE Modbus Remote I/O PCB (4-Layer)
+
+## Overview
+
+This project is an **industrial-style Remote I/O module** built around an **STM32 Nucleo-L152RE** microcontroller board and **Modbus RTU over RS-485** communication. It is designed to collect field sensor data, control external actuators/loads, and integrate with automation hosts such as PLCs, SCADA/HMI systems, or PC test scripts.
+
+**Purpose:** I built this project primarily to practice **4-layer PCB design skills**—including schematic hierarchy organization, power rail generation and distribution, mixed-signal layout (analog/digital separation), grounding strategies, and industrial communication routing.
+
+## Schematic Architecture
+
+| Page | Sheet Name | Description |
+| :--- | :--- | :--- |
+| Page 1 | `IO_device` | Top-level block diagram (root sheet) connecting all sub-sheets |
+| Page 2 | `AO` | Analog Output stage (**0–20 mA**) |
+| Page 3 | `DO` | Digital Output stage (**max 14 V DC**) |
+| Page 4 | `AI` | Analog Input stage (**0–20 mA** with **SPI** output to MCU) |
+| Page 5 | `DI` | Digital Input stage (**Low: 0 V**, **High: 24 V**) |
+| Page 6 | `CPU` | **STM32 Nucleo-L152RE** interface sheet |
+| Page 7 | `power` | **USB Type-C 5 V** input converted to **3.3 V**, **+12 V**, and **-12 V** rails |
+| Page 8 | `Communication` | **RS-485** interface for Modbus RTU communication |
+
+## Key Specifications
+
+- **PCB Stackup:** 4-layer PCB
+- **MCU / Host Board:** STM32 Nucleo-L152RE
+- **Analog Output (AO):** 0–20 mA
+- **Digital Output (DO):** Max 14 V DC
+- **Analog Input (AI):** 0–20 mA, SPI interface
+- **Digital Input (DI):** Low = 0 V, High = 24 V
+- **Power Supply:** USB Type-C 5 V → 3.3 V, +12 V, -12 V
+- **Communication:** RS-485 (Modbus RTU)
+
+## Design Notes & Checklist
+
+- **Power budget:** Generating ±12 V rails from a 5 V USB Type-C input requires careful current budgeting, decoupling, and switching noise control.
+- **Signal integrity & protection:** Consider galvanic isolation, TVS diodes, current-limiting resistors, and a 120 Ω termination resistor for the RS-485 bus.
+- **Suggested Repository Structure:**
+  - `pcb/` or `kicad/` — Schematic, 4-layer layout, footprints, and symbols
+  - `docs/` — Block diagrams, pinouts, Modbus register map, BOM, and test notes
+  - `fabrication/` — Gerbers, drill files, pick-and-place, and assembly drawings
+  - `firmware/` — STM32 firmware and Modbus test scripts
+
+## Project Status
+
+- [ ] Complete and verify 8-page schematic (ERC/DRC)
+- [ ] Review power budget for 3.3 V and ±12 V rails
+- [ ] Complete 4-layer PCB layout, ground planes, and clearances
+- [ ] Generate Gerber/BOM files for fabrication
+- [ ] Bring-up and test AI/AO/DI/DO and RS-485 Modbus communication
