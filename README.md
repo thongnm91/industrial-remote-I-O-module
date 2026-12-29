@@ -50,7 +50,12 @@ This project is an **industrial-style Remote I/O module** built around an **STM3
 **Bottom view**
 ![Bottom](./img/2026-12-29_211308.png)
 
-## Design Notes & Checklist
+**Rules Checker**
+
+![Checker](./img/2026-12-29_211646.png)
+These errors are clearance violations caused by the Default netclass requiring a 0.2 mm clearance, whereas the actual spacing on the board is 0.15 mm. They are generally not critical, PCB manufacturer supports 0.15 mm spacing and there is no solder-bridge or high-voltage risk.
+
+## Design Notes
 
 - **Power budget:** Generating ±12 V rails from a 5 V USB Type-C input requires careful current budgeting, decoupling, and switching noise control.
 - **Signal integrity & protection:** Consider optical isolation, TVS diodes/VDR resistor to avoid ESD.
