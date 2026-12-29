@@ -40,16 +40,15 @@ This project is an **industrial-style Remote I/O module** built around an **STM3
 **Communication**
 ![Communication](./img/2026-12-29_204805.png)
 
-## Key Specifications
+## PCB
 
-- **PCB Stackup:** 4-layer PCB
-- **MCU / Host Board:** STM32 Nucleo-L152RE
-- **Analog Output (AO):** 0–20 mA
-- **Digital Output (DO):** Max 14 V DC
-- **Analog Input (AI):** 0–20 mA, SPI interface
-- **Digital Input (DI):** Low = 0 V, High = 24 V
-- **Power Supply:** USB Type-C 5 V → 3.3 V, +12 V, -12 V
-- **Communication:** RS-485 (Modbus RTU)
+![PCB](./img/2026-12-29_211105.png)
+
+**Top view**
+![Top](./img/2026-12-29_211210.png)
+
+**Bottom view**
+![Bottom](./img/2026-12-29_211308.png)
 
 ## Design Notes & Checklist
 
