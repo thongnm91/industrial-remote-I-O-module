@@ -16,8 +16,29 @@ This project is an **industrial-style Remote I/O module** built around an **STM3
 | Page 4 | `AI` | Analog Input stage (**0–20 mA** with **SPI** output to MCU) |
 | Page 5 | `DI` | Digital Input stage (**Low: 0 V**, **High: 24 V**) |
 | Page 6 | `CPU` | **STM32 Nucleo-L152RE** interface sheet |
-| Page 7 | `power` | **USB Type-C 5 V** input converted to **3.3 V**, **+12 V**, and **-12 V** rails |
+| Page 7 | `Power` | **USB Type-C 5 V** input converted to **3.3 V**, **+12 V**, and **-12 V** rails |
 | Page 8 | `Communication` | **RS-485** interface for Modbus RTU communication |
+
+**AO**
+![AO](2026-12-29_202056.png)
+
+**DO**
+![DO](2026-12-29_202642.png)
+
+**AI**
+![AI](2026-12-29_202809.png)
+
+**DI**
+![DI](2026-12-29_203022.png)
+
+**CPU**
+![CPU](2026-12-29_203115.png)
+
+**Power**
+![power](2026-12-29_204649.png)
+
+**Communication**
+![Communication](2026-12-29_204805.png)
 
 ## Key Specifications
 
@@ -33,17 +54,16 @@ This project is an **industrial-style Remote I/O module** built around an **STM3
 ## Design Notes & Checklist
 
 - **Power budget:** Generating ±12 V rails from a 5 V USB Type-C input requires careful current budgeting, decoupling, and switching noise control.
-- **Signal integrity & protection:** Consider galvanic isolation, TVS diodes, current-limiting resistors, and a 120 Ω termination resistor for the RS-485 bus.
+- **Signal integrity & protection:** Consider optical isolation, TVS diodes/VDR resistor to avoid ESD.
 - **Suggested Repository Structure:**
   - `pcb/` or `kicad/` — Schematic, 4-layer layout, footprints, and symbols
   - `docs/` — Block diagrams, pinouts, Modbus register map, BOM, and test notes
-  - `fabrication/` — Gerbers, drill files, pick-and-place, and assembly drawings
   - `firmware/` — STM32 firmware and Modbus test scripts
 
 ## Project Status
 
-- [ ] Complete and verify 8-page schematic (ERC/DRC)
-- [ ] Review power budget for 3.3 V and ±12 V rails
-- [ ] Complete 4-layer PCB layout, ground planes, and clearances
+- [x] Complete and verify 8-page schematic (ERC/DRC)
+- [x] Review power budget for 3.3 V and ±12 V rails
+- [x] Complete 4-layer PCB layout, ground planes, and clearances
 - [ ] Generate Gerber/BOM files for fabrication
 - [ ] Bring-up and test AI/AO/DI/DO and RS-485 Modbus communication
