@@ -20,25 +20,25 @@ This project is an **industrial-style Remote I/O module** built around an **STM3
 | Page 8 | `Communication` | **RS-485** interface for Modbus RTU communication |
 
 **AO**
-![AO](2026-12-29_202056.png)
+![AO](./img/2026-12-29_202056.png)
 
 **DO**
-![DO](2026-12-29_202642.png)
+![DO](./img/2026-12-29_202642.png)
 
 **AI**
-![AI](2026-12-29_202809.png)
+![AI](./img/2026-12-29_202809.png)
 
 **DI**
-![DI](2026-12-29_203022.png)
+![DI](./img/2026-12-29_203022.png)
 
 **CPU**
-![CPU](2026-12-29_203115.png)
+![CPU](./img/2026-12-29_203115.png)
 
 **Power**
-![power](2026-12-29_204649.png)
+![power](./img/2026-12-29_204649.png)
 
 **Communication**
-![Communication](2026-12-29_204805.png)
+![Communication](./img/2026-12-29_204805.png)
 
 ## Key Specifications
 
