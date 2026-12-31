@@ -4,7 +4,7 @@
 
 This project is an **industrial-style Remote I/O module** built around an **STM32 Nucleo-L152RE** microcontroller board and **Modbus RTU over RS-485** communication. It is designed to collect field sensor data, control external actuators/loads, and integrate with automation hosts such as PLCs, SCADA/HMI systems, or PC test scripts.
 
-**Purpose:** Developed an initial PCB layout 4 layer intended to follow industrial design practices—including creepage/clearance spacing, galvanic isolation zones, ground plane partitioning, and EMC/ESD protection placement—for improved noise immunity. The layout is currently a draft and has not undergone formal design review or hardware validation.
+**Purpose:** Developed an initial PCB layout 4 layer intended to follow industrial design practices including creepage/clearance spacing, galvanic isolation zones, ground plane partitioning, and EMC/ESD protection placement for improved noise immunity. The layout is currently a draft and has not undergone formal design review or hardware validation.
 
 
 ## Schematic Architecture
